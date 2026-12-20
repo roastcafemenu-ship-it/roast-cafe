@@ -374,7 +374,7 @@
    "cat": "lgj65r",
    "name": "سوسیس تخم مرغ",
    "desc": "",
-   "price": 260000,
+   "price": 280000,
    "avail": true,
    "off": 0,
    "img": ""
@@ -384,7 +384,7 @@
    "cat": "lgj65r",
    "name": "نیمرو خرما",
    "desc": "",
-   "price": 220000,
+   "price": 280000,
    "avail": true,
    "off": 0,
    "img": ""
@@ -438,7 +438,7 @@
  "unit": "toman",
  "motto": "",
  "footer": "",
- "updated": "2026-12-20T10:56:18.334Z",
+ "updated": "2026-12-20T10:57:48.828Z",
  "instagram": "",
  "mapUrl": "",
  "address": ""
