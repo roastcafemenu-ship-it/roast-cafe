@@ -10,18 +10,7 @@
    "name": "قهوه"
   }
  ],
- "items": [
-  {
-   "id": "ibmq6s",
-   "cat": "do3q0x",
-   "name": "اسپرسو تک",
-   "desc": "",
-   "price": 150000,
-   "avail": true,
-   "off": 0,
-   "img": ""
-  }
- ],
+ "items": [],
  "logo": "",
  "theme": {
   "preset": "turq",
@@ -36,5 +25,5 @@
  "unit": "toman",
  "motto": "",
  "footer": "",
- "updated": "2026-12-20T07:26:35.963Z"
+ "updated": "2026-12-20T07:36:20.106Z"
 }
