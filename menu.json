@@ -1,8 +1,8 @@
 {
  "v": 1,
  "sample": false,
- "name": "کافه نمونه",
- "tagline": "هر روز از 11 صبح تا ۱۱ شب",
+ "name": "کافه خانه رست",
+ "tagline": "هر روز از 8 صبح تا ۱۱ شب",
  "shareUrl": "https://roastcafemenu-ship-it.github.io/roast-cafe/",
  "categories": [
   {
@@ -29,12 +29,12 @@
   "custom": "",
   "arch": true,
   "pattern": true,
-  "display": "aref",
+  "display": "naskh",
   "body": "vazir",
   "size": "m"
  },
  "unit": "toman",
  "motto": "",
  "footer": "",
- "updated": "2026-12-20T07:25:34.112Z"
+ "updated": "2026-12-20T07:26:20.143Z"
 }
